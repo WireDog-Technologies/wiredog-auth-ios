@@ -1,0 +1,1338 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    "%@" : {
+
+    },
+    "%@ comes first, so nobody else can move your codes." : {
+
+    },
+    "%@ didn't recognize you. Your codes are safe." : {
+
+    },
+    "%@ moved to Trash" : {
+
+    },
+    "%@, %@ is in your list with the same setup key." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@ is in your list with the same setup key."
+          }
+        }
+      }
+    },
+    "%@, %lld days left" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$lld days left"
+          }
+        }
+      }
+    },
+    "%lld" : {
+
+    },
+    "%lld codes added" : {
+
+    },
+    "%lld codes moved" : {
+
+    },
+    "%lld codes restored" : {
+
+    },
+    "%lld codes saved." : {
+
+    },
+    "%lld days left" : {
+
+    },
+    "%lld more were already on this device, so they were left alone." : {
+
+    },
+    "%lld of %lld codes" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld codes"
+          }
+        }
+      }
+    },
+    "%lld percent" : {
+
+    },
+    "%lld seconds" : {
+
+    },
+    "%lld seconds left" : {
+
+    },
+    "%llds" : {
+
+    },
+    "0" : {
+
+    },
+    "2FAS" : {
+
+    },
+    "30 days in Trash" : {
+
+    },
+    "A setup key has only letters and the numbers 2 to 7. Check group %lld." : {
+
+    },
+    "A setup key never has a 0, 1, 8 or 9. Check group %lld." : {
+
+    },
+    "A website shows you a QR code when you turn on 2FA. Scan it here." : {
+
+    },
+    "A WireDog backup file" : {
+
+    },
+    "About" : {
+
+    },
+    "Account" : {
+
+    },
+    "Add a code" : {
+
+    },
+    "Add a website so AutoFill can suggest this code." : {
+
+    },
+    "Add another website" : {
+
+    },
+    "Add code" : {
+
+    },
+    "Add your first code" : {
+
+    },
+    "Added" : {
+
+    },
+    "Advanced options" : {
+
+    },
+    "Aegis" : {
+
+    },
+    "After %lld minutes" : {
+
+    },
+    "After 1 hour" : {
+
+    },
+    "After 1 minute" : {
+
+    },
+    "Already here" : {
+
+    },
+    "Also suggested on ^[%lld more website](inflect: true)." : {
+
+    },
+    "An extra encrypted file, anywhere you like" : {
+
+    },
+    "Another app or a file" : {
+
+    },
+    "Anyone who sees this can make your codes." : {
+
+    },
+    "App lock" : {
+
+    },
+    "AutoFill" : {
+
+    },
+    "AutoFill can suggest this code on these websites." : {
+
+    },
+    "AutoFill can suggest this code on this website." : {
+
+    },
+    "Back" : {
+
+    },
+    "Back up my codes" : {
+
+    },
+    "Back up now" : {
+
+    },
+    "Back up your codes" : {
+
+    },
+    "Backed up %@" : {
+
+    },
+    "Backed up %@, check the folder" : {
+
+    },
+    "Backup" : {
+
+    },
+    "Backup is off. If you lose this device, nobody can get your codes back, including us." : {
+
+    },
+    "Backup is off. Without a backup file, nobody can bring these codes back, including us." : {
+
+    },
+    "Backup password" : {
+
+    },
+    "Bitwarden" : {
+
+    },
+    "Both ask for %@ first." : {
+
+    },
+    "By continuing you agree to the [Terms](terms) and the [Privacy Policy](privacy)." : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Change app lock" : {
+
+    },
+    "Change backup password" : {
+
+    },
+    "Change password" : {
+
+    },
+    "Change the backup password" : {
+
+    },
+    "Check one before you erase your old device. Your old device still has its codes too." : {
+
+    },
+    "Check that it's you" : {
+
+    },
+    "Check that the new code works before you remove the old one from Microsoft Authenticator." : {
+
+    },
+    "Check that you picked the right account. If it still fails, use that site's recovery codes, then set up 2FA there again." : {
+
+    },
+    "Check the spelling, or add it as a new code." : {
+
+    },
+    "Check where this folder is stored" : {
+
+    },
+    "Check where your backup is" : {
+
+    },
+    "Choose 2FAS Backup, then Export. Leave the password off." : {
+
+    },
+    "Choose a code" : {
+
+    },
+    "Choose a code on the left." : {
+
+    },
+    "Choose a file" : {
+
+    },
+    "Choose a picture" : {
+
+    },
+    "Choose another file" : {
+
+    },
+    "Choose another folder" : {
+
+    },
+    "Choose Data, then Export codes, as plain text." : {
+
+    },
+    "Choose Export." : {
+
+    },
+    "Choose Export. Pick a JSON or CSV file without a password." : {
+
+    },
+    "Choose Import & Export, then Export. Turn encryption off." : {
+
+    },
+    "Choose pictures" : {
+
+    },
+    "Choose Restore or import, then your backup file." : {
+
+    },
+    "Choose your backup file" : {
+
+    },
+    "Clear search" : {
+
+    },
+    "Close" : {
+
+    },
+    "Code hidden" : {
+
+    },
+    "Codes" : {
+
+    },
+    "Codes depend on the time. If your device's clock is even a minute off, websites turn them down." : {
+
+    },
+    "Codes don't sync between devices yet. You can copy them over from another device." : {
+
+    },
+    "Codes here can't be used to sign in. Each one is deleted for good after 30 days." : {
+
+    },
+    "Continue" : {
+
+    },
+    "Copied" : {
+
+    },
+    "Copy code" : {
+
+    },
+    "Copy codes from another device" : {
+
+    },
+    "Copy password" : {
+
+    },
+    "Copy setup key" : {
+
+    },
+    "Couldn't erase everything" : {
+
+    },
+    "Couldn't make the QR code" : {
+
+    },
+    "Couldn't read" : {
+
+    },
+    "Couldn't save" : {
+
+    },
+    "Couldn't write the backup. Check the backup folder, then try again." : {
+
+    },
+    "Couldn't write to that folder. Choose another one." : {
+
+    },
+    "Counted from when you leave the app." : {
+
+    },
+    "Counter" : {
+
+    },
+    "Counter-based" : {
+
+    },
+    "Delete" : {
+
+    },
+    "Delete %@ for good?" : {
+
+    },
+    "Delete %@?" : {
+
+    },
+    "Delete for good" : {
+
+    },
+    "Deleted codes wait here for 30 days, in case you need one back." : {
+
+    },
+    "Digits" : {
+
+    },
+    "Done" : {
+
+    },
+    "Edit" : {
+
+    },
+    "Encrypted file" : {
+
+    },
+    "Encrypted file, recommended" : {
+
+    },
+    "Ente Auth" : {
+
+    },
+    "Enter a website like example.com." : {
+
+    },
+    "Enter this code on the website to finish." : {
+
+    },
+    "Enter your backup password" : {
+
+    },
+    "Enter your backup password." : {
+
+    },
+    "Erase" : {
+
+    },
+    "Erase all codes on this device" : {
+
+    },
+    "Erase and start over" : {
+
+    },
+    "Erase everything now?" : {
+
+    },
+    "Erase this device" : {
+
+    },
+    "Erase this device?" : {
+
+    },
+    "Erasing" : {
+
+    },
+    "example.com" : {
+
+    },
+    "Export" : {
+
+    },
+    "Export your codes" : {
+
+    },
+    "File password" : {
+
+    },
+    "File saved" : {
+
+    },
+    "Forgot your password?" : {
+
+    },
+    "From the website" : {
+
+    },
+    "Get help" : {
+
+    },
+    "Get started" : {
+
+    },
+    "Getting your codes" : {
+
+    },
+    "GitHub" : {
+
+    },
+    "Go to Settings, then Backup, then Change backup password. A new backup is written with the new password." : {
+
+    },
+    "Go to Settings, then Move to a new device." : {
+
+    },
+    "Google Authenticator" : {
+
+    },
+    "Help" : {
+
+    },
+    "Here, tap + on the code list and scan it." : {
+
+    },
+    "Hide codes in the app switcher" : {
+
+    },
+    "Hide codes until tapped" : {
+
+    },
+    "Hide password" : {
+
+    },
+    "Hide this notice" : {
+
+    },
+    "I forgot my backup password" : {
+
+    },
+    "I forgot my password" : {
+
+    },
+    "I lost my device" : {
+
+    },
+    "I understand these codes will be gone from this device" : {
+
+    },
+    "I use WireDog Authenticator for my 2FA codes. It's free and open source, with no account needed." : {
+
+    },
+    "I'm getting a new device" : {
+
+    },
+    "If %@ doesn't work, you can use your device passcode." : {
+
+    },
+    "If it is still on, you could be locked out." : {
+
+    },
+    "If the device was stolen" : {
+
+    },
+    "If you choose a cloud folder, that company stores the encrypted file." : {
+
+    },
+    "If you don't" : {
+
+    },
+    "If you have a backup somewhere else" : {
+
+    },
+    "If you lose the device, you lose the backup too. Save a copy somewhere else." : {
+
+    },
+    "If you lose this device and have no backup, nobody can get your codes back, including us." : {
+
+    },
+    "If you lose this device, nobody can get them back." : {
+
+    },
+    "If you still have your device" : {
+
+    },
+    "If you turn on AutoFill, iOS keeps a list of your sites and account names on this device." : {
+
+    },
+    "If you've lost the device too" : {
+
+    },
+    "Import" : {
+
+    },
+    "Import what was scanned" : {
+
+    },
+    "In your other app, export your codes as a text or JSON file without a password." : {
+
+    },
+    "Install the app on another device." : {
+
+    },
+    "Invite your friends" : {
+
+    },
+    "Is it on this same device? If it lets you take screenshots, choose those pictures here and delete them afterward." : {
+
+    },
+    "It may be damaged or not finished downloading. Your codes on this device haven't changed." : {
+
+    },
+    "It shows one or more QR codes. Scan each one here." : {
+
+    },
+    "It's usually in iCloud Drive, in the WireDog Auth folder." : {
+
+    },
+    "Its setup key is damaged. Turn 2FA off and on again on that site to get a new one." : {
+
+    },
+    "Keep pointing at your old device." : {
+
+    },
+    "Keep this folder" : {
+
+    },
+    "Keep this up until your new device says it has every code." : {
+
+    },
+    "Keep your old device until you've checked a code on the new one." : {
+
+    },
+    "Keeps your codes private if someone picks up your unlocked device." : {
+
+    },
+    "Kept for 30 days" : {
+
+    },
+    "Last backup" : {
+
+    },
+    "Last backup failed" : {
+
+    },
+    "Last backup failed. Your codes are still safe on this device." : {
+
+    },
+    "Leave these alone unless the website gives you other values." : {
+
+    },
+    "Licenses" : {
+
+    },
+    "Lock" : {
+
+    },
+    "Long enough" : {
+
+    },
+    "Long enough. The two don't match yet." : {
+
+    },
+    "Made by WireDog Technologies" : {
+
+    },
+    "Make a different one" : {
+
+    },
+    "Make one for me" : {
+
+    },
+    "Method" : {
+
+    },
+    "Microsoft Authenticator" : {
+
+    },
+    "Microsoft Authenticator can't export codes, so there's no file to import. You can move them one website at a time." : {
+
+    },
+    "More from WireDog" : {
+
+    },
+    "Move %lld codes to this new device?" : {
+
+    },
+    "Move codes" : {
+
+    },
+    "Move down" : {
+
+    },
+    "Move from my old device" : {
+
+    },
+    "Move stopped" : {
+
+    },
+    "Move to a new device" : {
+
+    },
+    "Move to Trash" : {
+
+    },
+    "Move up" : {
+
+    },
+    "Move your codes" : {
+
+    },
+    "My codes don't work" : {
+
+    },
+    "name@example.com" : {
+
+    },
+    "Needs a password to open. Use it as a backup or to move to another device." : {
+
+    },
+    "Never" : {
+
+    },
+    "New changes won't be backed up. Files already saved stay where they are." : {
+
+    },
+    "New code" : {
+
+    },
+    "New code every" : {
+
+    },
+    "New codes are backed up by themselves." : {
+
+    },
+    "Next" : {
+
+    },
+    "Next code" : {
+
+    },
+    "Next: scan your old device" : {
+
+    },
+    "No code selected" : {
+
+    },
+    "No codes to move" : {
+
+    },
+    "No codes were added to this device. They are all still on your old device." : {
+
+    },
+    "No codes were found in that file." : {
+
+    },
+    "No match for \"%@\"" : {
+
+    },
+    "No phone number. No spam. No one watching." : {
+
+    },
+    "No working camera?" : {
+
+    },
+    "Nobody can open this file without it, not even us. If another device still has your codes, move them from it instead." : {
+
+    },
+    "Nobody can recover a backup password, including us." : {
+
+    },
+    "Not now" : {
+
+    },
+    "Note" : {
+
+    },
+    "Nothing from this app. This version has no account, no server, no analytics and no crash reporting." : {
+
+    },
+    "Off" : {
+
+    },
+    "OK" : {
+
+    },
+    "Older backup files still need the old password." : {
+
+    },
+    "On" : {
+
+    },
+    "On the new device, install the app and choose Move from my old device." : {
+
+    },
+    "On the old device, export an encrypted file. On the new one, choose Restore or import." : {
+
+    },
+    "On the old device, go to Settings, then Move to a new device." : {
+
+    },
+    "One code as a QR code" : {
+
+    },
+    "Only on this device, %@" : {
+
+    },
+    "Only one site turns you down?" : {
+
+    },
+    "Only scan a device you're holding." : {
+
+    },
+    "Only scan a device you're holding. Anyone who gets these codes can use them." : {
+
+    },
+    "Open 2FAS and go to Settings." : {
+
+    },
+    "Open Aegis and go to Settings." : {
+
+    },
+    "Open App Store" : {
+
+    },
+    "Open Bitwarden and go to Settings." : {
+
+    },
+    "Open Ente Auth and go to Settings." : {
+
+    },
+    "Open Google Authenticator." : {
+
+    },
+    "Open project page" : {
+
+    },
+    "Open Proton Authenticator and go to Settings." : {
+
+    },
+    "Open Settings" : {
+
+    },
+    "Open source" : {
+
+    },
+    "Open the Settings app." : {
+
+    },
+    "Open WireDog Auth on your old device." : {
+
+    },
+    "Open your codes" : {
+
+    },
+    "Optional, like example.com" : {
+
+    },
+    "Optional. Only you see it." : {
+
+    },
+    "Other apps can read it, and so can anyone who gets it." : {
+
+    },
+    "Password for this file" : {
+
+    },
+    "Picture %lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Picture %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "Pin to top" : {
+
+    },
+    "Plain file" : {
+
+    },
+    "Point your camera at each QR code in turn." : {
+
+    },
+    "Point your camera at the QR code on the website." : {
+
+    },
+    "Point your new device here" : {
+
+    },
+    "Previous code" : {
+
+    },
+    "Privacy policy" : {
+
+    },
+    "Private browsing on every network" : {
+
+    },
+    "Private Messenger" : {
+
+    },
+    "Proton Authenticator" : {
+
+    },
+    "Put back" : {
+
+    },
+    "QR code" : {
+
+    },
+    "Rate WireDog Authenticator" : {
+
+    },
+    "Remove website" : {
+
+    },
+    "Removes ^[%lld code](inflect: true) and this app's settings from this device." : {
+
+    },
+    "Removes ^[%lld code](inflect: true), %lld more in Trash, and this app's settings from this device." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Removes ^[%1$lld code](inflect: true), %2$lld more in Trash, and this app's settings from this device."
+          }
+        }
+      }
+    },
+    "Removes all codes and settings from this app" : {
+
+    },
+    "Removes this app's settings from this device. There are no codes to remove." : {
+
+    },
+    "Restore" : {
+
+    },
+    "Restore from a backup" : {
+
+    },
+    "Restore or import" : {
+
+    },
+    "Right away" : {
+
+    },
+    "Save" : {
+
+    },
+    "Save %lld codes" : {
+
+    },
+    "Save a backup first" : {
+
+    },
+    "Save a copy" : {
+
+    },
+    "Save a copy of your codes" : {
+
+    },
+    "Save a copy somewhere else too." : {
+
+    },
+    "Save a file anyone can read?" : {
+
+    },
+    "Save plain file" : {
+
+    },
+    "Save the file, then choose it here." : {
+
+    },
+    "Save the JSON file, then choose it here." : {
+
+    },
+    "Scan a QR code" : {
+
+    },
+    "Scan another" : {
+
+    },
+    "Scan the code on your new device." : {
+
+    },
+    "Scan the QR codes" : {
+
+    },
+    "Scan this code." : {
+
+    },
+    "Scan this with your old device" : {
+
+    },
+    "Scan, then check one code on a website." : {
+
+    },
+    "Scanned %lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scanned %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "Search" : {
+
+    },
+    "Secure 2FA codes.\nNo account needed." : {
+
+    },
+    "See my codes" : {
+
+    },
+    "Set a passcode on this device to use app lock." : {
+
+    },
+    "Set the clock" : {
+
+    },
+    "Set up an authenticator app again. The website shows a new QR code." : {
+
+    },
+    "Set up backup" : {
+
+    },
+    "Settings" : {
+
+    },
+    "Setup key" : {
+
+    },
+    "Share it" : {
+
+    },
+    "Show all websites" : {
+
+    },
+    "Show it" : {
+
+    },
+    "Show password" : {
+
+    },
+    "Show QR code" : {
+
+    },
+    "Show setup key" : {
+
+    },
+    "Show this code's secret" : {
+
+    },
+    "Shows a blank screen instead of your codes when you switch apps." : {
+
+    },
+    "Sign in to the website and open its security settings." : {
+
+    },
+    "Site" : {
+
+    },
+    "Something from this app is still on this device. Try again." : {
+
+    },
+    "Something is wrong with the list on this device. Nothing has been deleted. You can bring your codes back from a backup." : {
+
+    },
+    "Start again" : {
+
+    },
+    "Start with an empty list" : {
+
+    },
+    "Step %lld of 4" : {
+
+    },
+    "Tap General, then Date & Time." : {
+
+    },
+    "Tap the menu, then Transfer accounts, then Export accounts." : {
+
+    },
+    "Tap to show" : {
+
+    },
+    "Terms" : {
+
+    },
+    "That code's setup key is damaged. Ask the website for a new one." : {
+
+    },
+    "That file has a password. Export it again without one, and delete it when you're done." : {
+
+    },
+    "That file is too big." : {
+
+    },
+    "That password doesn't open this file. Check each word for typos." : {
+
+    },
+    "That QR code isn't for 2FA. Look for one on the site's security page." : {
+
+    },
+    "The backup can't be opened. Use each site's recovery codes." : {
+
+    },
+    "The camera is off for this app" : {
+
+    },
+    "The camera lost the picture. Point at your old device again." : {
+
+    },
+    "The list on this device can't be opened. Erasing removes it for good, along with this app's settings." : {
+
+    },
+    "There are too many codes to move this way. Export an encrypted file instead." : {
+
+    },
+    "There's no QR code in that picture." : {
+
+    },
+    "This backup is only on this device. Save a copy somewhere else too." : {
+
+    },
+    "This backup survives losing your device" : {
+
+    },
+    "This backup survives losing your device." : {
+
+    },
+    "This can't be undone." : {
+
+    },
+    "This device keeps its own list." : {
+
+    },
+    "This doesn't turn off 2FA on your sites. Without a backup or recovery codes, you could be locked out." : {
+
+    },
+    "This file can't be read" : {
+
+    },
+    "This file was made by a newer version. Your codes on this device haven't changed." : {
+
+    },
+    "This folder is on this device" : {
+
+    },
+    "This isn't a 2FA code." : {
+
+    },
+    "This kind of code isn't supported." : {
+
+    },
+    "This kind of code isn't supported. Keep it in your old app." : {
+
+    },
+    "Those codes couldn't be opened. Start again on both devices." : {
+
+    },
+    "Those pictures have no transfer QR code." : {
+
+    },
+    "Time-based" : {
+
+    },
+    "Trash" : {
+
+    },
+    "Trash is empty" : {
+
+    },
+    "Try %@ again" : {
+
+    },
+    "Try again" : {
+
+    },
+    "Turn it on in Settings, or add the code another way." : {
+
+    },
+    "Turn off" : {
+
+    },
+    "Turn off 2FA on %@ first" : {
+
+    },
+    "Turn off backup" : {
+
+    },
+    "Turn off backup?" : {
+
+    },
+    "Turn on" : {
+
+    },
+    "Turn on %@" : {
+
+    },
+    "Turn on app lock" : {
+
+    },
+    "Turn on AutoFill" : {
+
+    },
+    "Turn on Set Automatically." : {
+
+    },
+    "Type" : {
+
+    },
+    "Type it again" : {
+
+    },
+    "Type it in" : {
+
+    },
+    "Type the setup key" : {
+
+    },
+    "Type the words in order, with a space between them." : {
+
+    },
+    "Undo" : {
+
+    },
+    "Unlock with %@" : {
+
+    },
+    "Unlock your device" : {
+
+    },
+    "Unnamed" : {
+
+    },
+    "Update the app" : {
+
+    },
+    "Update the app first" : {
+
+    },
+    "Update the app to use this code" : {
+
+    },
+    "Use %@" : {
+
+    },
+    "Use %@ to open your codes?" : {
+
+    },
+    "Use Apple's Find My to lock or erase it, and reset 2FA on your important sites." : {
+
+    },
+    "Use at least 12 characters. A few random words work well." : {
+
+    },
+    "Use device passcode" : {
+
+    },
+    "Use my backup password" : {
+
+    },
+    "Use my own password" : {
+
+    },
+    "Use this password" : {
+
+    },
+    "Version %@" : {
+
+    },
+    "We can't tell if it stays safe when you lose this device. Save a copy somewhere else too." : {
+
+    },
+    "We can't tell if it survives losing this device." : {
+
+    },
+    "We can't tell if this backup survives losing your device. Save a copy somewhere else too." : {
+
+    },
+    "Website" : {
+
+    },
+    "What WireDog can see" : {
+
+    },
+    "Which app are your codes in now?" : {
+
+    },
+    "Whoever opens it can use your codes. Delete it as soon as your other app has them." : {
+
+    },
+    "WireDog\nAuthenticator" : {
+
+    },
+    "WireDog Auth folder" : {
+
+    },
+    "WireDog Authenticator" : {
+
+    },
+    "WireDog Authenticator is built with these open source projects." : {
+
+    },
+    "WireDog backup" : {
+
+    },
+    "WireDog can't recover this password. If you forget it and lose this device, the backup can't be opened." : {
+
+    },
+    "WireDog can't recover this password. Save it somewhere safe, like a password manager." : {
+
+    },
+    "WireDog can't recover this password. Without it, the file can't be opened." : {
+
+    },
+    "WireDog VPN" : {
+
+    },
+    "Works offline. Nothing is sent to us." : {
+
+    },
+    "You already have this code" : {
+
+    },
+    "You can change this later in Settings." : {
+
+    },
+    "You can put the code back until then." : {
+
+    },
+    "You can't undo this. If 2FA is still on for this site, you could be locked out." : {
+
+    },
+    "You need these six words to open your backup." : {
+
+    },
+    "Your backup files stay where they are. You'll need your backup password to open them." : {
+
+    },
+    "Your backup is only on this device" : {
+
+    },
+    "Your backup password" : {
+
+    },
+    "Your change wasn't saved. Your codes are as they were. Check that the device has free space." : {
+
+    },
+    "Your codes are locked" : {
+
+    },
+    "Your codes are still safe on this device." : {
+
+    },
+    "Your codes can appear above the keyboard, so you don't have to copy them." : {
+
+    },
+    "Your codes can be opened once the device is unlocked." : {
+
+    },
+    "Your codes can't be opened" : {
+
+    },
+    "Your codes can't be recovered, by us or anyone else. Sign in to each site with its recovery codes, or ask its support to reset 2FA." : {
+
+    },
+    "Your codes have no backup" : {
+
+    },
+    "Your codes stay on this device, and in the backup folder you choose. Backup files are encrypted with your password." : {
+
+    },
+    "Your codes were saved by a newer version. Nothing has been deleted." : {
+
+    },
+    "Your last backup failed, so your newest codes may not be in it." : {
+
+    },
+    "Your new backup password" : {
+
+    },
+    "Your old app keeps its codes. Importing only makes a copy." : {
+
+    },
+    "your passcode" : {
+
+    }
+  },
+  "version" : "1.0"
+}

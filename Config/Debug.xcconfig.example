@@ -1,0 +1,8 @@
+// Debug builds. Copy this file to Debug.xcconfig. Debug.xcconfig is not committed.
+#include "Shared.xcconfig"
+
+#include? "Overrides.local.xcconfig"
+
+// Demo mode: uncomment the line below to try the app with sample codes. Run it with the launch argument
+// `-screen codes` (or welcome, add, edit, settings, backup, applock). Never in a release build.
+// SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG DEMO_DATA

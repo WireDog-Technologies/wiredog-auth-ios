@@ -1,0 +1,87 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    "%lld percent" : {
+
+    },
+    "%lld seconds left" : {
+
+    },
+    "%llds" : {
+
+    },
+    "All codes" : {
+
+    },
+    "Back" : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Clear search" : {
+
+    },
+    "Close" : {
+
+    },
+    "Code hidden" : {
+
+    },
+    "Codes" : {
+
+    },
+    "Copied" : {
+
+    },
+    "Fill in your code" : {
+
+    },
+    "New code" : {
+
+    },
+    "Next" : {
+
+    },
+    "No code matches %@. Only use a code if you trust this site." : {
+
+    },
+    "Off" : {
+
+    },
+    "On" : {
+
+    },
+    "Open WireDog Auth to fix this." : {
+
+    },
+    "Open your codes" : {
+
+    },
+    "Search" : {
+
+    },
+    "Suggested for %@" : {
+
+    },
+    "Tap to show" : {
+
+    },
+    "Unlock with %@" : {
+
+    },
+    "Update the app to use this code" : {
+
+    },
+    "Your codes can't be opened" : {
+
+    },
+    "your passcode" : {
+
+    }
+  },
+  "version" : "1.0"
+}

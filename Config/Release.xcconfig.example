@@ -1,0 +1,4 @@
+// Release builds. Copy this file to Release.xcconfig. Release.xcconfig is not committed.
+#include "Shared.xcconfig"
+
+#include? "Overrides.local.xcconfig"
